@@ -1,5 +1,20 @@
-## Hi there 👋
+## Hi I'm Suying 👋
 
+Curiously exploring around:
+
+  - 📊 Data
+
+  - 🤖 AI
+
+  - 🎬 Media
+
+  - 💼 Careers
+
+  - ✈️ Travel
+
+and whatever else catches my attention.
+
+**Keep learning. Always exploring.**
 <!--
 **DorisSL/DorisSL** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
