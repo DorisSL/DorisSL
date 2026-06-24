@@ -16,11 +16,7 @@ Exploring ideas at the intersection of:
 and the occasional random rabbit hole. 
 
 ---
-**Always learning.**
-
-**Always building.**
-
-**Always exploring.**
+> Always learning.<br> Always building.<br> Always exploring.
 
 <!--
 **DorisSL/DorisSL** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
